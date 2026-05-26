@@ -1,0 +1,21 @@
+:root {
+  --bg-main: #f5f7fa;
+  --border-main: #d0d7de;
+
+  --header-bg: #e9eef5;
+  --accent: #4f8cff;
+
+  --input-bg: #ffffff;
+  --input-border: #d0d7de;
+
+  --button-bg: #4f8cff;
+  --button-text: #ffffff;
+
+  --list-bg: #ffffff;
+  --list-border: #d0d7de;
+
+  --item-bg: #f1f3f5;
+  --item-border: #d0d7de;
+
+  --text-main: #222;
+}
