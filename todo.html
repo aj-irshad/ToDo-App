@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do App: Local Storage</title>
+    <link rel="stylesheet" href="toDo.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Hello,</h1>
+      <p>Time: <span id="time"></span></p>
+    </header>
+    <main>
+      <p class="name">To Do List</p>
+      <section id="inputSection">
+        <input
+          type="text"
+          name="toDoInput"
+          id="toDoInput"
+          placeholder="Add new task"
+        />
+        <button id="listAddButton">Add</button>
+      </section>
+
+      <section id="listSection">
+        <ul id="listContainer"></ul>
+      </section>
+    </main>
+
+    <script src="todo.js"></script>
+  </body>
+</html>
